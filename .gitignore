@@ -1,0 +1,9 @@
+build/
+.vs/
+.vscode/
+out/
+*.exe
+*.obj
+*.pdb
+CMakeCache.txt
+CMakeFiles/
